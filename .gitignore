@@ -1,0 +1,58 @@
+# Data and artifacts — never committed.
+# The workspace holds 39.3 GB of corpora, checkpoints and experiment logs. Publishing any of it
+# would make the repository unusable to clone and would ship a 12 GB model by accident.
+data/
+runs/
+models/
+*.pt
+*.gguf
+*.bin
+*.safetensors
+*.log
+*.err
+
+# Editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Backups and scratch
+*.bak
+*.bak2
+*_old.*
+_scratch/
+tmp/
+temp/
+
+# Credentials — none found in this workspace, listed so a future contribution cannot add one
+.env
+.env.*
+*credentials*
+*secrets*
+*.pem
+*.key
+
+# HuggingFace cache — 942 MB of model weights, and a local cache is not source
+_hf_cache/
+.cache/
+huggingface/
+
+# Harness session records — private conversation history, not part of the project
+.dsh/
+.dsh/*
+**/.dsh/
+
+# Agent and tool scratch
+*.transcript.md
+handoff-*.md
